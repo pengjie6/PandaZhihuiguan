@@ -1,0 +1,50 @@
+# ---- Unity 生成目录（不进版本库）----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# ---- Unity 自动生成的工程/IDE 文件 ----
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.vs/
+.consulo/
+sysinfo.txt
+crashlytics-build.properties
+
+# ---- 构建产物 ----
+/tt-minigame/
+/[Bb]uilds/
+/[Aa]ssets/[Aa]ssetStoreTools*
+/[Aa]ssets/StreamingAssets/aa.meta
+/[Aa]ssets/StreamingAssets/aa/*
+
+# ---- 系统与工具 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- WorkBuddy 工作区：只保留笔记与脚本，忽略大体积备份/临时素材 ----
+/.workbuddy/backup/
+/.workbuddy/tmp/
+/.workbuddy/gen/
+/.workbuddy/tools/__pycache__/

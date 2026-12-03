@@ -1,0 +1,1228 @@
+fileFormatVersion: 2
+guid: fbff0938b2f2d5a468aba482ffab2e4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: P_Panda
+  - first:
+      213: 21300002
+    second: PGlow
+  - first:
+      213: 21300004
+    second: A_Panda
+  - first:
+      213: 21300006
+    second: AGlow
+  - first:
+      213: 21300008
+    second: N_Panda
+  - first:
+      213: 21300010
+    second: NGlow
+  - first:
+      213: 21300012
+    second: D_Panda
+  - first:
+      213: 21300014
+    second: DGlow
+  - first:
+      213: 21300016
+    second: A2_Panda
+  - first:
+      213: 21300018
+    second: C_Commander
+  - first:
+      213: 21300020
+    second: CGlow
+  - first:
+      213: 21300022
+    second: O_Commander
+  - first:
+      213: 21300024
+    second: OGlow
+  - first:
+      213: 21300026
+    second: M_Commander
+  - first:
+      213: 21300028
+    second: MGlow
+  - first:
+      213: 21300030
+    second: M2_Commander
+  - first:
+      213: 21300032
+    second: A_Commander
+  - first:
+      213: 21300034
+    second: N_Commander
+  - first:
+      213: 21300036
+    second: D_Commander
+  - first:
+      213: 21300038
+    second: R_Commander
+  - first:
+      213: 21300040
+    second: E_Commander
+  - first:
+      213: 21300042
+    second: EGlow
+  - first:
+      213: 21300044
+    second: RGlow
+  - first:
+      213: 21300046
+    second: LowerTextHolderMiddle
+  - first:
+      213: 21300048
+    second: LowerTextHolderLeft
+  - first:
+      213: 21300050
+    second: LowerTextHolderRight
+  - first:
+      213: 21300052
+    second: A_LowerText
+  - first:
+      213: 21300054
+    second: I_LowerText
+  - first:
+      213: 21300056
+    second: R_LowerText
+  - first:
+      213: 21300058
+    second: C_LowerText
+  - first:
+      213: 21300060
+    second: O_LowerText
+  - first:
+      213: 21300062
+    second: M_LowerText
+  - first:
+      213: 21300064
+    second: B_LowerText
+  - first:
+      213: 21300066
+    second: A2_LowerText
+  - first:
+      213: 21300068
+    second: T_LowerText
+  - first:
+      213: 21300070
+    second: SilverMetalHolder
+  - first:
+      213: 21300072
+    second: GoldMiddlePart
+  - first:
+      213: 21300074
+    second: GoldLeftPart
+  - first:
+      213: 21300076
+    second: GoldRightPart
+  - first:
+      213: 21300078
+    second: GoldMiddleSmallPart
+  - first:
+      213: 21300080
+    second: GoldLowerPart
+  - first:
+      213: 21300082
+    second: RadiaGradient
+  - first:
+      213: 21300084
+    second: SpotLight
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 56
+  maxTextureSize: 1024
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: P_Panda
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 887
+        width: 88
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f40cd79fcb2dd40baec197b33cc401
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PGlow
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 905
+        width: 79
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cdd77152b66384a828d355bd6ed6d5
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: A_Panda
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 900
+        width: 94
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12f752ee81214f49bce6a1d75db97e1
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AGlow
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 917
+        width: 88
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d3d3fc7cb01ab40ab8a01f5c2b2606
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: N_Panda
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 901
+        width: 92
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c62b5512fdf6c469ad558fb72067a3
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NGlow
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 918
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7be49641025cb4db1eccc496349cfe
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D_Panda
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 899
+        width: 88
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59c32f9e1c410446a6271e3e97893ca
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DGlow
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 917
+        width: 80
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fa4fc7f27e05143b81a6471bfd749f
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: A2_Panda
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 888
+        width: 101
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1189652add848704081c3d7fb1fb5d8c
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_Commander
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 775
+        width: 86
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914fa5d4f2df1634988230741d1e50ff
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CGlow
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 811
+        width: 79
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab994441bba0364888b8ad932ffe2df
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: O_Commander
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 795
+        width: 87
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f057d308832e8a64b966c4f0802a31c1
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGlow
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 815
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb02a0155bdf7b45a128fe2571ff340
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_Commander
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 794
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411021c6f8cba694384082d0d6e2e8f8
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MGlow
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 813
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f5305909184bf47a60292aaabc9d74
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M2_Commander
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 796
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba92574ba74c8d44496a789d2f82b47f
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: A_Commander
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 795
+        width: 76
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fbb39e3dbd67646966c00bb5bc7253
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: N_Commander
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 785
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af720fb45183ad84288fcd7fbc628c03
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D_Commander
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 783
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324643c88f7011944a0cb7753e667e35
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: R_Commander
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 816
+        width: 63
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4866f7125ac9b498c6237d26e4a5e0
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: E_Commander
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 925
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da7c753cf68e3b4a832b824415fbc5c
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EGlow
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 943
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0107f73d6b008df42b94cd0f2c68a1d2
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RGlow
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 835
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128393783f9329f499367a4ea1cc62d1
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LowerTextHolderMiddle
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 693
+        width: 398
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078993e2d06d3404bb8fee83bcf418cc
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LowerTextHolderLeft
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 722
+        width: 77
+        height: 65
+      alignment: 9
+      pivot: {x: 0.7599333, y: 0.5452834}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597f99fcbde82444389ea27a21b7dd8c
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LowerTextHolderRight
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 725
+        width: 77
+        height: 65
+      alignment: 9
+      pivot: {x: 0.24006712, y: 0.5724525}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9535df35aaaa676469fa4f8b84c9be0b
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: A_LowerText
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 726
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5f353278f44a94dbdab9ccd2236220
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: I_LowerText
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 728
+        width: 24
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1b161da2486154693e553e33e8cc5c
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: R_LowerText
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 726
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f954a5f6f30c9e4daf17ac159ae2e09
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LowerText
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 726
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904b39fceee0737429a697cfb374049c
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: O_LowerText
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 725
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7537b0cb6724724ea71f9c0659348bf
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_LowerText
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 724
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bc8d6b95c927940b62ca66622b96b0
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: B_LowerText
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 725
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a3a90a25986b5429d5b3ca61b72815
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: A2_LowerText
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 723
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c600d740c0f448c4ebf32aabb3bf2b50
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: T_LowerText
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 722
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c78eb965d739a54a89e6ed97ddc5df6
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverMetalHolder
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 282
+        width: 537
+        height: 408
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837f90e06e7f6554a9902901eede7ced
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoldMiddlePart
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 567
+        width: 480
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72734eaef4789e74cb8f083feb2bebaa
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoldLeftPart
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 410
+        width: 200
+        height: 145
+      alignment: 9
+      pivot: {x: 0.8822412, y: 0.5114614}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dec047bc4aecb64dbd08163b5f5a74b
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoldRightPart
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 411
+        width: 199
+        height: 144
+      alignment: 9
+      pivot: {x: 0.17012185, y: 0.50577056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971e00a1feab33f48a6b6897d0b05e6b
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoldMiddleSmallPart
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 466
+        width: 67
+        height: 80
+      alignment: 9
+      pivot: {x: 0.52480394, y: 0.6661911}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71e8d268a8608840b6f0a8ba996ddbb
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoldLowerPart
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 333
+        width: 156
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ceda7e0b7fd48749b837e5814e34edf
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RadiaGradient
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 116
+        width: 205
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836f994d6ff2e7c4fba566d792657e53
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpotLight
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 7
+        width: 1012
+        height: 110
+      alignment: 9
+      pivot: {x: 0.98116803, y: 0.49999976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259767274937cc54da187fff7fc12543
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      A2_LowerText: 21300066
+      A2_Panda: 21300016
+      AGlow: 21300006
+      A_Commander: 21300032
+      A_LowerText: 21300052
+      A_Panda: 21300004
+      B_LowerText: 21300064
+      CGlow: 21300020
+      C_Commander: 21300018
+      C_LowerText: 21300058
+      DGlow: 21300014
+      D_Commander: 21300036
+      D_Panda: 21300012
+      EGlow: 21300042
+      E_Commander: 21300040
+      GoldLeftPart: 21300074
+      GoldLowerPart: 21300080
+      GoldMiddlePart: 21300072
+      GoldMiddleSmallPart: 21300078
+      GoldRightPart: 21300076
+      I_LowerText: 21300054
+      LowerTextHolderLeft: 21300048
+      LowerTextHolderMiddle: 21300046
+      LowerTextHolderRight: 21300050
+      M2_Commander: 21300030
+      MGlow: 21300028
+      M_Commander: 21300026
+      M_LowerText: 21300062
+      NGlow: 21300010
+      N_Commander: 21300034
+      N_Panda: 21300008
+      OGlow: 21300024
+      O_Commander: 21300022
+      O_LowerText: 21300060
+      PGlow: 21300002
+      P_Panda: 21300000
+      RGlow: 21300044
+      R_Commander: 21300038
+      R_LowerText: 21300056
+      RadiaGradient: 21300082
+      SilverMetalHolder: 21300070
+      SpotLight: 21300084
+      T_LowerText: 21300068
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
